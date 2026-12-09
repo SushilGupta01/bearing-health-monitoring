@@ -1,0 +1,847 @@
+{
+  "data": {
+    "synthetic": false,
+    "n_snapshots": 9461,
+    "n_bearings": 12,
+    "n_features": 21,
+    "sampling_rate_hz": 20000,
+    "shaft_rpm": 2000,
+    "radial_load_lb": 6000,
+    "experiments": {
+      "1": {
+        "snapshots": 2156,
+        "start": "2003-10-22 12:06:24",
+        "end": "2003-11-25 23:39:56",
+        "duration_hours": 827.5588888888889
+      },
+      "2": {
+        "snapshots": 982,
+        "start": "2004-02-12 10:32:39",
+        "end": "2004-02-19 06:02:39",
+        "duration_hours": 163.5
+      },
+      "3": {
+        "snapshots": 6323,
+        "start": "2004-03-04 09:27:46",
+        "end": "2004-04-18 02:32:55",
+        "duration_hours": 1073.0858333333333
+      }
+    }
+  },
+  "settings": {
+    "baseline_window": [
+      0.05,
+      0.5
+    ],
+    "pca_variance": 0.95,
+    "alarm_percentile": 99.0,
+    "alarm_persistence": 3,
+    "fault_frequencies_hz": {
+      "shaft": 33.33,
+      "FTF": 14.78,
+      "BPFO": 236.4,
+      "BPFI": 296.93,
+      "BSF": 139.92
+    }
+  },
+  "bearings": [
+    {
+      "bearing_id": "T1-B1",
+      "failed": false,
+      "documented_mode": null,
+      "alarm_time": "2003-11-21 19:36:56",
+      "end_time": "2003-11-25 23:39:56",
+      "lead_time_hours": 100.05,
+      "identified_mode": "roller element",
+      "mode_scores": {
+        "outer race": 1.84,
+        "inner race": 1.4,
+        "roller element": 4.61
+      },
+      "evidence": {
+        "outer race": {
+          "signature": "BPFO",
+          "expected_hz": 236.4,
+          "peak_hz": 226.56,
+          "ratio": 1.84
+        },
+        "inner race": {
+          "signature": "BPFI",
+          "expected_hz": 296.93,
+          "peak_hz": 292.97,
+          "ratio": 1.4
+        },
+        "roller element": {
+          "signature": "FTF",
+          "expected_hz": 14.78,
+          "peak_hz": 14.65,
+          "ratio": 4.61
+        }
+      },
+      "envelope_band_hz": [
+        3500.0,
+        4500.0
+      ],
+      "mode_correct": null
+    },
+    {
+      "bearing_id": "T1-B2",
+      "failed": false,
+      "documented_mode": null,
+      "alarm_time": "2003-11-21 16:56:56",
+      "end_time": "2003-11-25 23:39:56",
+      "lead_time_hours": 102.71666666666667,
+      "identified_mode": "roller element",
+      "mode_scores": {
+        "outer race": 2.19,
+        "inner race": 1.63,
+        "roller element": 4.94
+      },
+      "evidence": {
+        "outer race": {
+          "signature": "BPFO",
+          "expected_hz": 236.4,
+          "peak_hz": 226.56,
+          "ratio": 2.19
+        },
+        "inner race": {
+          "signature": "BPFI",
+          "expected_hz": 296.93,
+          "peak_hz": 292.97,
+          "ratio": 1.63
+        },
+        "roller element": {
+          "signature": "FTF",
+          "expected_hz": 14.78,
+          "peak_hz": 14.65,
+          "ratio": 4.94
+        }
+      },
+      "envelope_band_hz": [
+        7500.0,
+        8500.0
+      ],
+      "mode_correct": null
+    },
+    {
+      "bearing_id": "T1-B3",
+      "failed": true,
+      "documented_mode": "inner race",
+      "alarm_time": "2003-11-14 23:48:46",
+      "end_time": "2003-11-25 23:39:56",
+      "lead_time_hours": 263.85277777777776,
+      "identified_mode": "inner race",
+      "mode_scores": {
+        "outer race": 1.47,
+        "inner race": 4.52,
+        "roller element": 2.42
+      },
+      "evidence": {
+        "outer race": {
+          "signature": "BPFO",
+          "expected_hz": 236.4,
+          "peak_hz": 229.49,
+          "ratio": 1.47
+        },
+        "inner race": {
+          "signature": "BPFI",
+          "expected_hz": 296.93,
+          "peak_hz": 293.95,
+          "ratio": 4.52
+        },
+        "roller element": {
+          "signature": "FTF",
+          "expected_hz": 14.78,
+          "peak_hz": 14.65,
+          "ratio": 2.42
+        }
+      },
+      "envelope_band_hz": [
+        1000.0,
+        3000.0
+      ],
+      "mode_correct": true
+    },
+    {
+      "bearing_id": "T1-B4",
+      "failed": true,
+      "documented_mode": "roller element",
+      "alarm_time": "2003-11-17 19:52:30",
+      "end_time": "2003-11-25 23:39:56",
+      "lead_time_hours": 195.79055555555556,
+      "identified_mode": "roller element",
+      "mode_scores": {
+        "outer race": 2.02,
+        "inner race": 1.39,
+        "roller element": 11.59
+      },
+      "evidence": {
+        "outer race": {
+          "signature": "BPFO",
+          "expected_hz": 236.4,
+          "peak_hz": 232.42,
+          "ratio": 2.02
+        },
+        "inner race": {
+          "signature": "BPFI",
+          "expected_hz": 296.93,
+          "peak_hz": 292.97,
+          "ratio": 1.39
+        },
+        "roller element": {
+          "signature": "FTF",
+          "expected_hz": 14.78,
+          "peak_hz": 14.65,
+          "ratio": 11.59
+        }
+      },
+      "envelope_band_hz": [
+        4500.0,
+        6500.0
+      ],
+      "mode_correct": true
+    },
+    {
+      "bearing_id": "T2-B1",
+      "failed": true,
+      "documented_mode": "outer race",
+      "alarm_time": "2004-02-16 03:32:39",
+      "end_time": "2004-02-19 06:02:39",
+      "lead_time_hours": 74.5,
+      "identified_mode": "outer race",
+      "mode_scores": {
+        "outer race": 14.02,
+        "inner race": 2.38,
+        "roller element": 1.54
+      },
+      "evidence": {
+        "outer race": {
+          "signature": "BPFO",
+          "expected_hz": 236.4,
+          "peak_hz": 230.47,
+          "ratio": 14.02
+        },
+        "inner race": {
+          "signature": "BPFI",
+          "expected_hz": 296.93,
+          "peak_hz": 288.09,
+          "ratio": 2.38
+        },
+        "roller element": {
+          "signature": "2xBSF",
+          "expected_hz": 279.83,
+          "peak_hz": 271.48,
+          "ratio": 1.54
+        }
+      },
+      "envelope_band_hz": [
+        6500.0,
+        8500.0
+      ],
+      "mode_correct": true
+    },
+    {
+      "bearing_id": "T2-B2",
+      "failed": false,
+      "documented_mode": null,
+      "alarm_time": "2004-02-17 07:52:39",
+      "end_time": "2004-02-19 06:02:39",
+      "lead_time_hours": 46.166666666666664,
+      "identified_mode": "undetermined",
+      "mode_scores": {
+        "outer race": 1.55,
+        "inner race": 1.28,
+        "roller element": 1.45
+      },
+      "evidence": {
+        "outer race": {
+          "signature": "BPFO",
+          "expected_hz": 236.4,
+          "peak_hz": 231.45,
+          "ratio": 1.55
+        },
+        "inner race": {
+          "signature": "BPFI",
+          "expected_hz": 296.93,
+          "peak_hz": 290.04,
+          "ratio": 1.28
+        },
+        "roller element": {
+          "signature": "BSF",
+          "expected_hz": 139.92,
+          "peak_hz": 135.74,
+          "ratio": 1.45
+        }
+      },
+      "envelope_band_hz": [
+        8000.0,
+        9000.0
+      ],
+      "mode_correct": null
+    },
+    {
+      "bearing_id": "T2-B3",
+      "failed": false,
+      "documented_mode": null,
+      "alarm_time": "2004-02-18 06:32:39",
+      "end_time": "2004-02-19 06:02:39",
+      "lead_time_hours": 23.5,
+      "identified_mode": "undetermined",
+      "mode_scores": {
+        "outer race": 2.62,
+        "inner race": 2.49,
+        "roller element": 2.28
+      },
+      "evidence": {
+        "outer race": {
+          "signature": "BPFO",
+          "expected_hz": 236.4,
+          "peak_hz": 231.45,
+          "ratio": 2.62
+        },
+        "inner race": {
+          "signature": "BPFI",
+          "expected_hz": 296.93,
+          "peak_hz": 293.95,
+          "ratio": 2.49
+        },
+        "roller element": {
+          "signature": "FTF",
+          "expected_hz": 14.78,
+          "peak_hz": 14.65,
+          "ratio": 2.28
+        }
+      },
+      "envelope_band_hz": [
+        7000.0,
+        9000.0
+      ],
+      "mode_correct": null
+    },
+    {
+      "bearing_id": "T2-B4",
+      "failed": false,
+      "documented_mode": null,
+      "alarm_time": "2004-02-16 22:52:39",
+      "end_time": "2004-02-19 06:02:39",
+      "lead_time_hours": 55.166666666666664,
+      "identified_mode": "undetermined",
+      "mode_scores": {
+        "outer race": 2.73,
+        "inner race": 1.63,
+        "roller element": 1.39
+      },
+      "evidence": {
+        "outer race": {
+          "signature": "BPFO",
+          "expected_hz": 236.4,
+          "peak_hz": 231.45,
+          "ratio": 2.73
+        },
+        "inner race": {
+          "signature": "BPFI",
+          "expected_hz": 296.93,
+          "peak_hz": 295.9,
+          "ratio": 1.63
+        },
+        "roller element": {
+          "signature": "2xBSF",
+          "expected_hz": 279.83,
+          "peak_hz": 275.39,
+          "ratio": 1.39
+        }
+      },
+      "envelope_band_hz": [
+        6500.0,
+        8500.0
+      ],
+      "mode_correct": null
+    },
+    {
+      "bearing_id": "T3-B1",
+      "failed": false,
+      "documented_mode": null,
+      "alarm_time": "2004-04-15 15:32:55",
+      "end_time": "2004-04-18 02:32:55",
+      "lead_time_hours": 59.0,
+      "identified_mode": "outer race",
+      "mode_scores": {
+        "outer race": 3.57,
+        "inner race": 1.24,
+        "roller element": 2.41
+      },
+      "evidence": {
+        "outer race": {
+          "signature": "BPFO",
+          "expected_hz": 236.4,
+          "peak_hz": 231.45,
+          "ratio": 3.57
+        },
+        "inner race": {
+          "signature": "BPFI",
+          "expected_hz": 296.93,
+          "peak_hz": 295.9,
+          "ratio": 1.24
+        },
+        "roller element": {
+          "signature": "FTF",
+          "expected_hz": 14.78,
+          "peak_hz": 14.65,
+          "ratio": 2.41
+        }
+      },
+      "envelope_band_hz": [
+        2500.0,
+        4500.0
+      ],
+      "mode_correct": null
+    },
+    {
+      "bearing_id": "T3-B2",
+      "failed": false,
+      "documented_mode": null,
+      "alarm_time": "2004-04-15 17:52:55",
+      "end_time": "2004-04-18 02:32:55",
+      "lead_time_hours": 56.666666666666664,
+      "identified_mode": "undetermined",
+      "mode_scores": {
+        "outer race": 2.4,
+        "inner race": 1.6,
+        "roller element": 2.98
+      },
+      "evidence": {
+        "outer race": {
+          "signature": "BPFO",
+          "expected_hz": 236.4,
+          "peak_hz": 231.45,
+          "ratio": 2.4
+        },
+        "inner race": {
+          "signature": "BPFI",
+          "expected_hz": 296.93,
+          "peak_hz": 290.04,
+          "ratio": 1.6
+        },
+        "roller element": {
+          "signature": "FTF",
+          "expected_hz": 14.78,
+          "peak_hz": 14.65,
+          "ratio": 2.98
+        }
+      },
+      "envelope_band_hz": [
+        6500.0,
+        8500.0
+      ],
+      "mode_correct": null
+    },
+    {
+      "bearing_id": "T3-B3",
+      "failed": true,
+      "documented_mode": "outer race",
+      "alarm_time": "2004-03-28 23:01:57",
+      "end_time": "2004-04-18 02:32:55",
+      "lead_time_hours": 483.5161111111111,
+      "identified_mode": "outer race",
+      "mode_scores": {
+        "outer race": 9.49,
+        "inner race": 1.18,
+        "roller element": 2.0
+      },
+      "evidence": {
+        "outer race": {
+          "signature": "BPFO",
+          "expected_hz": 236.4,
+          "peak_hz": 230.47,
+          "ratio": 9.49
+        },
+        "inner race": {
+          "signature": "BPFI",
+          "expected_hz": 296.93,
+          "peak_hz": 288.09,
+          "ratio": 1.18
+        },
+        "roller element": {
+          "signature": "FTF",
+          "expected_hz": 14.78,
+          "peak_hz": 14.65,
+          "ratio": 2.0
+        }
+      },
+      "envelope_band_hz": [
+        5500.0,
+        7500.0
+      ],
+      "mode_correct": true
+    },
+    {
+      "bearing_id": "T3-B4",
+      "failed": false,
+      "documented_mode": null,
+      "alarm_time": "2004-04-16 08:52:55",
+      "end_time": "2004-04-18 02:32:55",
+      "lead_time_hours": 41.666666666666664,
+      "identified_mode": "undetermined",
+      "mode_scores": {
+        "outer race": 2.09,
+        "inner race": 1.28,
+        "roller element": 1.21
+      },
+      "evidence": {
+        "outer race": {
+          "signature": "BPFO",
+          "expected_hz": 236.4,
+          "peak_hz": 231.45,
+          "ratio": 2.09
+        },
+        "inner race": {
+          "signature": "BPFI",
+          "expected_hz": 296.93,
+          "peak_hz": 298.83,
+          "ratio": 1.28
+        },
+        "roller element": {
+          "signature": "FTF",
+          "expected_hz": 14.78,
+          "peak_hz": 13.67,
+          "ratio": 1.21
+        }
+      },
+      "envelope_band_hz": [
+        6500.0,
+        7500.0
+      ],
+      "mode_correct": null
+    }
+  ],
+  "rul": {
+    "summary": {
+      "baseline": {
+        "mae_hours": 130.7989625470201,
+        "rmse_hours": 136.42799651715686,
+        "mae_pct": 88.63782276735654
+      },
+      "exponential": {
+        "mae_hours": 186.14154148506015,
+        "rmse_hours": 277.1782494991912,
+        "mae_pct": 82.43681013235378
+      },
+      "random_forest": {
+        "mae_hours": 76.71271844532609,
+        "rmse_hours": 95.3768668277971,
+        "mae_pct": 35.65292966411381
+      }
+    },
+    "per_bearing": [
+      {
+        "bearing_id": "T1-B3",
+        "model": "baseline",
+        "mae_hours": 61.88470306513409,
+        "rmse_hours": 63.48541745130605,
+        "mae_pct": 23.45425490166894
+      },
+      {
+        "bearing_id": "T1-B3",
+        "model": "exponential",
+        "mae_hours": 246.62388618144107,
+        "rmse_hours": 380.99410292140607,
+        "mae_pct": 93.4702633258433
+      },
+      {
+        "bearing_id": "T1-B3",
+        "model": "random_forest",
+        "mae_hours": 79.0969022575637,
+        "rmse_hours": 108.46948897806034,
+        "mae_pct": 29.977665167573388
+      },
+      {
+        "bearing_id": "T1-B4",
+        "model": "baseline",
+        "mae_hours": 68.0622222222222,
+        "rmse_hours": 68.0622222222222,
+        "mae_pct": 34.762770874772634
+      },
+      {
+        "bearing_id": "T1-B4",
+        "model": "exponential",
+        "mae_hours": 205.11613024551835,
+        "rmse_hours": 348.93308374811363,
+        "mae_pct": 104.76303602260154
+      },
+      {
+        "bearing_id": "T1-B4",
+        "model": "random_forest",
+        "mae_hours": 44.499508961804835,
+        "rmse_hours": 63.277386631234315,
+        "mae_pct": 22.72811823611078
+      },
+      {
+        "bearing_id": "T2-B1",
+        "model": "baseline",
+        "mae_hours": 189.3527777777777,
+        "rmse_hours": 189.35277777777773,
+        "mae_pct": 254.16480238627878
+      },
+      {
+        "bearing_id": "T2-B1",
+        "model": "exponential",
+        "mae_hours": 62.48736337643321,
+        "rmse_hours": 117.84444045033494,
+        "mae_pct": 83.87565553883651
+      },
+      {
+        "bearing_id": "T2-B1",
+        "model": "random_forest",
+        "mae_hours": 45.80116363086502,
+        "rmse_hours": 46.94799376282486,
+        "mae_pct": 61.47807198773828
+      },
+      {
+        "bearing_id": "T3-B3",
+        "model": "baseline",
+        "mae_hours": 203.89614712294633,
+        "rmse_hours": 224.81156861732146,
+        "mae_pct": 42.16946290670579
+      },
+      {
+        "bearing_id": "T3-B3",
+        "model": "exponential",
+        "mae_hours": 230.33878613684797,
+        "rmse_hours": 260.9413708769103,
+        "mae_pct": 47.63828564213376
+      },
+      {
+        "bearing_id": "T3-B3",
+        "model": "random_forest",
+        "mae_hours": 137.45329893107078,
+        "rmse_hours": 162.8125979390689,
+        "mae_pct": 28.427863265032812
+      }
+    ]
+  },
+  "alarm_summary": {
+    "tests": [
+      {
+        "experiment": 1,
+        "first_alarm_bearing": "T1-B3",
+        "first_alarm_on_failed_bearing": true
+      },
+      {
+        "experiment": 2,
+        "first_alarm_bearing": "T2-B1",
+        "first_alarm_on_failed_bearing": true
+      },
+      {
+        "experiment": 3,
+        "first_alarm_bearing": "T3-B3",
+        "first_alarm_on_failed_bearing": true
+      }
+    ],
+    "first_alarm_on_failed_bearing": 3,
+    "n_tests": 3,
+    "failures_detected": 4,
+    "n_failures": 4,
+    "median_lead_hours": 229.82166666666666,
+    "healthy_alarms_before_failure_alarm": [],
+    "healthy_alarms_after_failure_alarm": [
+      "T1-B1",
+      "T1-B2",
+      "T2-B2",
+      "T2-B3",
+      "T2-B4",
+      "T3-B1",
+      "T3-B2",
+      "T3-B4"
+    ],
+    "n_healthy": 8
+  },
+  "alarm_sensitivity": [
+    {
+      "baseline_window": [
+        0.05,
+        0.3
+      ],
+      "persistence": 3,
+      "first_alarm_on_failed_bearing": 1,
+      "n_tests": 3,
+      "failures_detected": 4,
+      "n_failures": 4,
+      "median_lead_hours": 211.07166666666666,
+      "false_alarms": 4,
+      "n_healthy": 8
+    },
+    {
+      "baseline_window": [
+        0.05,
+        0.3
+      ],
+      "persistence": 6,
+      "first_alarm_on_failed_bearing": 1,
+      "n_tests": 3,
+      "failures_detected": 4,
+      "n_failures": 4,
+      "median_lead_hours": 120.22347222222223,
+      "false_alarms": 4,
+      "n_healthy": 8
+    },
+    {
+      "baseline_window": [
+        0.05,
+        0.5
+      ],
+      "persistence": 3,
+      "first_alarm_on_failed_bearing": 3,
+      "n_tests": 3,
+      "failures_detected": 4,
+      "n_failures": 4,
+      "median_lead_hours": 229.82166666666666,
+      "false_alarms": 0,
+      "n_healthy": 8
+    },
+    {
+      "baseline_window": [
+        0.05,
+        0.5
+      ],
+      "persistence": 6,
+      "first_alarm_on_failed_bearing": 3,
+      "n_tests": 3,
+      "failures_detected": 4,
+      "n_failures": 4,
+      "median_lead_hours": 121.32208333333332,
+      "false_alarms": 0,
+      "n_healthy": 8
+    }
+  ],
+  "confirmations": {
+    "T1-B1": {
+      "time": "2003-11-22 07:26:56",
+      "mode": "roller element",
+      "correct": null,
+      "lead_time_hours": 88.21666666666667,
+      "evidence": {
+        "signature": "FTF",
+        "expected_hz": 14.78,
+        "peak_hz": 14.65,
+        "ratio": 4.22
+      }
+    },
+    "T1-B2": {
+      "time": "2003-11-22 04:46:56",
+      "mode": "roller element",
+      "correct": null,
+      "lead_time_hours": 90.88333333333334,
+      "evidence": {
+        "signature": "FTF",
+        "expected_hz": 14.78,
+        "peak_hz": 14.65,
+        "ratio": 4.68
+      }
+    },
+    "T1-B3": {
+      "time": "2003-11-15 23:38:46",
+      "mode": "roller element",
+      "correct": false,
+      "lead_time_hours": 240.01944444444445,
+      "evidence": {
+        "signature": "FTF",
+        "expected_hz": 14.78,
+        "peak_hz": 14.65,
+        "ratio": 3.88
+      }
+    },
+    "T1-B4": {
+      "time": "2003-11-18 07:42:30",
+      "mode": "roller element",
+      "correct": true,
+      "lead_time_hours": 183.9572222222222,
+      "evidence": {
+        "signature": "FTF",
+        "expected_hz": 14.78,
+        "peak_hz": 14.65,
+        "ratio": 4.41
+      }
+    },
+    "T2-B1": {
+      "time": "2004-02-16 15:22:39",
+      "mode": "outer race",
+      "correct": true,
+      "lead_time_hours": 62.666666666666664,
+      "evidence": {
+        "signature": "BPFO",
+        "expected_hz": 236.4,
+        "peak_hz": 230.47,
+        "ratio": 7.04
+      }
+    },
+    "T2-B2": null,
+    "T2-B3": null,
+    "T2-B4": {
+      "time": "2004-02-17 16:42:39",
+      "mode": "outer race",
+      "correct": null,
+      "lead_time_hours": 37.333333333333336,
+      "evidence": {
+        "signature": "BPFO",
+        "expected_hz": 236.4,
+        "peak_hz": 230.47,
+        "ratio": 5.3
+      }
+    },
+    "T3-B1": {
+      "time": "2004-04-17 21:22:55",
+      "mode": "outer race",
+      "correct": null,
+      "lead_time_hours": 5.166666666666667,
+      "evidence": {
+        "signature": "BPFO",
+        "expected_hz": 236.4,
+        "peak_hz": 231.45,
+        "ratio": 3.54
+      }
+    },
+    "T3-B2": {
+      "time": "2004-04-16 05:42:55",
+      "mode": "roller element",
+      "correct": null,
+      "lead_time_hours": 44.833333333333336,
+      "evidence": {
+        "signature": "FTF",
+        "expected_hz": 14.78,
+        "peak_hz": 14.65,
+        "ratio": 3.39
+      }
+    },
+    "T3-B3": {
+      "time": "2004-04-15 12:52:55",
+      "mode": "inner race",
+      "correct": false,
+      "lead_time_hours": 61.666666666666664,
+      "evidence": {
+        "signature": "BPFI",
+        "expected_hz": 296.93,
+        "peak_hz": 294.92,
+        "ratio": 4.37
+      }
+    },
+    "T3-B4": {
+      "time": "2004-04-16 20:42:55",
+      "mode": "outer race",
+      "correct": null,
+      "lead_time_hours": 29.833333333333332,
+      "evidence": {
+        "signature": "BPFO",
+        "expected_hz": 236.4,
+        "peak_hz": 231.45,
+        "ratio": 12.99
+      }
+    }
+  },
+  "figures": [
+    "figures/feature_trends.png",
+    "figures/kurtosis_histograms.png",
+    "figures/health_index.png",
+    "figures/envelope_spectra.png",
+    "figures/rul_predictions.png"
+  ]
+}
